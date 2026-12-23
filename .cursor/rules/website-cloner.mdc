@@ -1,0 +1,16 @@
+---
+description: Clone website + aset jadi salinan offline dengan skill website-cloner
+alwaysApply: false
+---
+
+Bila user meminta clone/mirror/backup/download website atau salinan
+offline, baca `skills/website-cloner/SKILL.md` secara utuh dan ikuti
+isinya, termasuk gerbang izin (hanya situs milik user/berizin/berlisensi
+terbuka/belajar lokal; tolak phishing dan bypass login/paywall/CAPTCHA).
+
+Script inti: `skills/website-cloner/scripts/clone.py` dan
+`verifikasi.py` (Python 3.9+, stdlib saja). Panduan mendalam di
+`skills/website-cloner/references/`. Pasang skill ke Cursor:
+`python3 pasang.py --agent cursor`. Selalu verifikasi hasil
+(verifikasi.py + screenshot banding) dan laporkan batas
+backend/login/pembayaran dengan jujur.
