@@ -1,0 +1,19 @@
+# Hasil clone & paket chat (dibuat lokal, jangan commit)
+clone-*/
+hasil-clone/
+paket-chat/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Screenshot verifikasi
+shot-*.png
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
